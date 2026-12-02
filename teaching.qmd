@@ -17,7 +17,7 @@ title: "Teaching"
 
 ::: {style="text-align: left"}
 - POL319 – Elections and Voting (Fall 2025, 2026)
-- POL365 – Political Representation (Winter 2026)
+- POL365 – Political Representation (Winter 2026, 2027)
 :::
 
 ##### Faculty of Information, University of Toronto
